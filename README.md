@@ -43,3 +43,6 @@
   - Correlation matrix for numerical columns
 
 ### 5th Commit
+
+- Added a new route `/df3_summary` to display summary statistics and key insights for df3 (2006-2017).
+- Added a new route `/compare_stats` to visualize and compare the main statistics (average close price, maximum volume, standard deviation of close price) across df1, df2, and df3 using a bar chart.
