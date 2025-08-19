@@ -22,6 +22,15 @@
 
 ### 3rd Commit
 
+- Added a new route `/df1_summary` to display summary statistics and key insights for df1 (1970-1990).
+- The summary includes:
+  - Date range covered
+  - Missing values per column
+  - Descriptive statistics (mean, std, min, max, etc.)
+  - Average closing price
+  - Maximum trading volume
+  - Correlation matrix for numerical columns
+
 ### 4th Commit
 
 ### 5th Commit
