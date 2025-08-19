@@ -33,4 +33,13 @@
 
 ### 4th Commit
 
+- Added a new route `/df2_summary` to display summary statistics and key insights for df2 (1991-2005).
+- The summary includes:
+  - Date range covered
+  - Missing values per column
+  - Descriptive statistics (mean, std, min, max, etc.)
+  - Average closing price
+  - Maximum trading volume
+  - Correlation matrix for numerical columns
+
 ### 5th Commit
